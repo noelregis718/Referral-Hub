@@ -1,3 +1,10 @@
+/**
+ * ReferralHub - Main Application Component
+ * @author Noel Regis
+ * @email noelregis718@gmail.com
+ * @github https://github.com/noelregis718
+ */
+
 import './App.css'
 import { useEffect } from 'react'
 import Login from './components/Login'
